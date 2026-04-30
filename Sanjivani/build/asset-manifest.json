@@ -1,0 +1,25 @@
+{
+  "files": {
+    "main.css": "/static/css/main.b70d11a8.css",
+    "main.js": "/static/js/main.829bcefe.js",
+    "static/media/Space.mp4": "/static/media/Space.0b56c10630d5baf149c9.mp4",
+    "static/media/LandImg.png": "/static/media/LandImg.51c137e754af534a7cb6.png",
+    "static/media/Sudhaar.png": "/static/media/Sudhaar.2848bbb8cfc228ea3423.png",
+    "static/media/Go-Green.png": "/static/media/Go-Green.da1c953768e043a034d6.png",
+    "static/media/contactus.png": "/static/media/contactus.d483e38211dee110b7c1.png",
+    "static/media/Gyaan.png": "/static/media/Gyaan.209b8afc80ac141a26e2.png",
+    "static/media/Nirmaan.png": "/static/media/Nirmaan.9a78b29e258a2e9468f4.png",
+    "static/media/Muskaan.png": "/static/media/Muskaan.1ecf9a614a8d9e619e96.png",
+    "static/media/sunrise.jpg": "/static/media/sunrise.dd82eb88a92f782bbe19.jpg",
+    "static/media/page-header.jpg": "/static/media/page-header.fd3412329174d44dd714.jpg",
+    "static/media/facts.jpg": "/static/media/facts.68283964d92e94d94091.jpg",
+    "static/media/donate.jpg": "/static/media/donate.3b427f02e6a92dc18552.jpg",
+    "index.html": "/index.html",
+    "main.b70d11a8.css.map": "/static/css/main.b70d11a8.css.map",
+    "main.829bcefe.js.map": "/static/js/main.829bcefe.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b70d11a8.css",
+    "static/js/main.829bcefe.js"
+  ]
+}
